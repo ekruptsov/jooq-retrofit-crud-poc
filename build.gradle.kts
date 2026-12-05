@@ -4,7 +4,7 @@ import org.testcontainers.containers.PostgreSQLContainer
 buildscript {
     dependencies {
         classpath("org.testcontainers:postgresql:1.21.4")
-        classpath("org.flywaydb:flyway-database-postgresql:13.12.2")
+        classpath("org.flywaydb:flyway-database-postgresql:13.13.0")
     }
 }
 
@@ -15,7 +15,7 @@ plugins {
     id("com.github.spotbugs") version "6.5.15"
     id("com.diffplug.spotless") version "8.12.0"
 
-    id("org.flywaydb.flyway") version "13.12.2"
+    id("org.flywaydb.flyway") version "13.13.0"
     id("nu.studer.jooq") version "10.2.1"
 
     id("java")
@@ -34,7 +34,7 @@ repositories {
 
 val resilience4jVersion = "1.7.1"
 val retrofitVersion = "3.0.0"
-val postgresqlVersion = "42.7.14"
+val postgresqlVersion = "42.7.15"
 val testcontainersVersion = "1.21.4"
 
 dependencies {
